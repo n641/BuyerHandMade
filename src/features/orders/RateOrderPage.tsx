@@ -6,12 +6,13 @@ import { Card } from '../../components/Card';
 import { Button } from '../../components/Button';
 import { Icon } from '../../components/Icon';
 import { StarRating } from '../../components/StarRating';
-import { getOrder } from '../../data/orders';
+import { useOrders } from '../../context/OrdersContext';
 import './orders.css';
 
 export default function RateOrderPage() {
   const { id = '' } = useParams();
   const { t } = useTranslation();
+  const { getOrder } = useOrders();
   const [rating, setRating] = useState(0);
   const [text, setText] = useState('');
   const [done, setDone] = useState(false);

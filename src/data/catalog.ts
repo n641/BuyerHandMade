@@ -14,7 +14,10 @@ import bowl from '../assets/shop/product-bowl.jpg';
 import mask from '../assets/shop/product-mask.jpg';
 import storefrontBanner from '../assets/shop/storefront-banner.jpg';
 import lifestyle from '../assets/shop/lifestyle-pottery.jpg';
-import avatar from '../assets/shop/avatar-user.jpg';
+import logoSunSea from '../assets/shop/logo-sun-sea.jpg';
+import logoHeritage from '../assets/shop/logo-heritage-hands.jpg';
+import logoNile from '../assets/shop/logo-nile-weavers.jpg';
+import logoGreenEarth from '../assets/shop/logo-green-earth.jpg';
 
 export const categories: Category[] = [
   { slug: 'ceramics', icon: 'package', productCount: 24 },
@@ -30,7 +33,7 @@ export const providers: Provider[] = [
   {
     id: 'clay-co',
     name: 'Clay & Co.',
-    avatar,
+    avatar: logoSunSea,
     banner: storefrontBanner,
     location: { en: 'Cairo, Egypt', ar: 'القاهرة، مصر' },
     bio: {
@@ -45,7 +48,7 @@ export const providers: Provider[] = [
   {
     id: 'luna',
     name: 'Luna Handmade',
-    avatar,
+    avatar: logoHeritage,
     banner: storefrontBanner,
     location: { en: 'Alexandria, Egypt', ar: 'الإسكندرية، مصر' },
     bio: {
@@ -60,7 +63,7 @@ export const providers: Provider[] = [
   {
     id: 'woven',
     name: 'Woven Stories',
-    avatar,
+    avatar: logoNile,
     banner: storefrontBanner,
     location: { en: 'Fayoum, Egypt', ar: 'الفيوم، مصر' },
     bio: {
@@ -75,7 +78,7 @@ export const providers: Provider[] = [
   {
     id: 'terra',
     name: 'Terra Studio',
-    avatar,
+    avatar: logoGreenEarth,
     banner: storefrontBanner,
     location: { en: 'Cairo, Egypt', ar: 'القاهرة، مصر' },
     bio: {

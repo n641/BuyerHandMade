@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Page } from '../../layouts/Page';
 import { EmptyState } from '../../components/EmptyState';
@@ -8,6 +8,7 @@ import { PriceTag } from '../../components/PriceTag';
 import { Card } from '../../components/Card';
 import { Icon } from '../../components/Icon';
 import { useCart } from '../../context/CartContext';
+import { useAuth } from '../../context/AuthContext';
 import { formatPrice, useLang } from '../../lib/localize';
 import './CartPage.css';
 
@@ -16,7 +17,15 @@ const SHIPPING = 40;
 export default function CartPage() {
   const { t } = useTranslation();
   const { lang, tl } = useLang();
+  const navigate = useNavigate();
+  const { isAuthenticated } = useAuth();
   const { lines, subtotal, setQty, remove } = useCart();
+
+  // Guests must log in before checking out; remember the checkout intent.
+  const goToCheckout = () =>
+    isAuthenticated
+      ? navigate('/checkout')
+      : navigate('/login', { state: { from: '/checkout' } });
 
   if (lines.length === 0) {
     return (
@@ -84,7 +93,9 @@ export default function CartPage() {
             <span>{t('cart.total')}</span>
             <span>{formatPrice(subtotal + SHIPPING, lang)}</span>
           </div>
-          <Button fullWidth>{t('cart.checkout')}</Button>
+          <Button fullWidth onClick={goToCheckout}>
+            {isAuthenticated ? t('cart.checkout') : t('checkout.loginRequired')}
+          </Button>
         </Card>
       </div>
     </Page>

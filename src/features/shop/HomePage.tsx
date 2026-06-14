@@ -5,6 +5,8 @@ import { SectionHeading } from '../../components/SectionHeading';
 import { CategoryCard } from '../../components/CategoryCard';
 import { ProductCard } from '../../components/ProductCard';
 import { Button } from '../../components/Button';
+import { PartnersSection } from './PartnersSection';
+import { PartnerCTA } from './PartnerCTA';
 import { categories, getDeals, products } from '../../data/catalog';
 import heroImage from '../../assets/shop/hero-crafts.jpg';
 import './HomePage.css';
@@ -57,6 +59,13 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      <div className="home-section">
+        <PartnersSection />
+      </div>
+      <div className="home-section">
+        <PartnerCTA />
+      </div>
     </Page>
   );
 }

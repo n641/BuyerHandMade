@@ -1,0 +1,129 @@
+/* ---- Our Artisan Partners ---- */
+.partners {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: clamp(24px, 3vw, 32px);
+  background: var(--hm-surface);
+  border: 1px solid var(--hm-border-soft);
+  border-radius: var(--hm-radius-lg);
+}
+.partners__title {
+  font-size: clamp(20px, 2.4vw, 24px);
+  text-align: center;
+}
+.partners__row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(20px, 4vw, 48px);
+}
+.partners__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--hm-ink-2);
+  width: 96px;
+}
+.partners__item:hover {
+  text-decoration: none;
+}
+.partners__logo {
+  display: block;
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--hm-surface);
+  border: 1px solid var(--hm-border);
+  box-shadow: var(--hm-shadow-sm);
+  transition: transform 0.15s ease, border-color 0.2s ease;
+}
+.partners__item:hover .partners__logo {
+  transform: translateY(-3px);
+  border-color: var(--hm-coral);
+}
+.partners__logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.partners__name {
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+.partners__item:hover .partners__name {
+  color: var(--hm-coral);
+}
+
+/* ---- Become a Partner CTA ---- */
+.pcta {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: clamp(24px, 4vw, 48px);
+  padding: clamp(28px, 4vw, 56px);
+  background: var(--hm-surface);
+  border: 1px solid var(--hm-border-soft);
+  border-radius: var(--hm-radius-lg);
+}
+.pcta__blob {
+  position: absolute;
+  inset-block-start: -81px;
+  inset-inline-end: -81px;
+  width: 256px;
+  height: 256px;
+  border-radius: 50%;
+  background: rgba(174, 48, 41, 0.1);
+  filter: blur(32px);
+  pointer-events: none;
+}
+.pcta__body {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+.pcta__title {
+  font-size: clamp(28px, 3.6vw, 42px);
+  line-height: 1.1;
+  color: var(--hm-teal);
+}
+.pcta__text {
+  color: var(--hm-teal);
+  opacity: 0.85;
+  line-height: 1.55;
+}
+.pcta__media {
+  position: relative;
+  flex: 0 0 40%;
+  max-width: 360px;
+}
+.pcta__media img {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: var(--hm-radius-lg);
+}
+
+@media (max-width: 760px) {
+  .pcta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .pcta__media {
+    order: -1;
+    flex-basis: auto;
+    max-width: none;
+  }
+  .pcta__media img {
+    aspect-ratio: 16 / 9;
+  }
+}

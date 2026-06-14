@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import type { FormEvent } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { useAuth } from '../../context/AuthContext';
 import { AuthLayout } from '../../layouts/AuthLayout';
 import { AuthFormHeader } from './AuthFormHeader';
 import { TextField } from '../../components/TextField';
@@ -14,6 +15,9 @@ import './auth-forms.css';
 export default function LoginPage() {
   const { t } = useTranslation();
   const navigate = useNavigate();
+  const location = useLocation();
+  const { login } = useAuth();
+  const from = (location.state as { from?: string } | null)?.from ?? '/home';
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [errors, setErrors] = useState<{ email?: string; password?: string }>({});
@@ -29,10 +33,11 @@ export default function LoginPage() {
     setErrors(next);
     if (Object.keys(next).length > 0) return;
 
-    // UI-only: simulate a request, then enter the app at the home page.
+    // UI-only: simulate a request, mark authenticated, then continue where intended.
     setSubmitting(true);
     window.setTimeout(() => {
-      navigate('/home', { replace: true });
+      login();
+      navigate(from, { replace: true });
     }, 700);
   };
 

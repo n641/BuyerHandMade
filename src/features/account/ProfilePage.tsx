@@ -6,16 +6,42 @@ import { Avatar } from '../../components/Avatar';
 import { Button } from '../../components/Button';
 import { Icon, type IconName } from '../../components/Icon';
 import { useLang } from '../../lib/localize';
+import { useAuth } from '../../context/AuthContext';
 import { useFavourites } from '../../context/FavouritesContext';
+import { useOrders } from '../../context/OrdersContext';
 import { currentUser } from '../../data/user';
-import { orders } from '../../data/orders';
 import './account.css';
 
 export default function ProfilePage() {
   const { t } = useTranslation();
   const { tl } = useLang();
   const navigate = useNavigate();
+  const { isAuthenticated, logout } = useAuth();
   const { count: favCount } = useFavourites();
+  const { orders } = useOrders();
+
+  // Guest: prompt to log in / sign up — no account options.
+  if (!isAuthenticated) {
+    return (
+      <Page width="narrow">
+        <Card className="guest-card">
+          <span className="guest-card__icon">
+            <Icon name="user" size={40} />
+          </span>
+          <h1>{t('profile.guestTitle')}</h1>
+          <p>{t('profile.guestMessage')}</p>
+          <div className="guest-card__actions">
+            <Link to="/login">
+              <Button>{t('profile.login')}</Button>
+            </Link>
+            <Link to="/signup">
+              <Button variant="ghost">{t('profile.signup')}</Button>
+            </Link>
+          </div>
+        </Card>
+      </Page>
+    );
+  }
 
   const menu: { to: string; icon: IconName; label: string }[] = [
     { to: '/profile/edit', icon: 'edit', label: t('profile.editProfile') },
@@ -24,6 +50,11 @@ export default function ProfilePage() {
     { to: '/settings', icon: 'settings', label: t('nav.settings') },
     { to: '/partner', icon: 'store', label: t('nav.partner') },
   ];
+
+  const handleLogout = () => {
+    logout();
+    navigate('/home');
+  };
 
   return (
     <Page width="narrow">
@@ -79,7 +110,7 @@ export default function ProfilePage() {
         ))}
       </nav>
 
-      <Button variant="ghost" fullWidth onClick={() => navigate('/login')}>
+      <Button variant="ghost" fullWidth onClick={handleLogout}>
         <Icon name="logout" size={18} />
         {t('profile.logout')}
       </Button>

@@ -5,12 +5,13 @@ import { Page } from '../../layouts/Page';
 import { Card } from '../../components/Card';
 import { Button } from '../../components/Button';
 import { Icon } from '../../components/Icon';
-import { getOrder } from '../../data/orders';
+import { useOrders } from '../../context/OrdersContext';
 import './orders.css';
 
 export default function UploadReceiptPage() {
   const { id = '' } = useParams();
   const { t } = useTranslation();
+  const { getOrder } = useOrders();
   const [preview, setPreview] = useState<string>();
   const [hasFile, setHasFile] = useState(false);
   const [done, setDone] = useState(false);

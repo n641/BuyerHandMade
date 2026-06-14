@@ -97,6 +97,26 @@
   margin-block-start: 2px;
   color: var(--hm-coral);
 }
+.od-kv {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 8px;
+  border-block-start: 1px solid var(--hm-border-soft);
+}
+.od-kv:first-of-type {
+  border-block-start: none;
+  padding-block-start: 0;
+}
+.od-kv > span:first-child {
+  color: var(--hm-muted);
+  flex: none;
+}
+.od-kv > span:last-child {
+  text-align: end;
+  font-weight: 600;
+  color: var(--hm-ink);
+}
 
 .od-summary {
   position: sticky;

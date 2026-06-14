@@ -1,5 +1,6 @@
 import { createBrowserRouter, Navigate } from 'react-router-dom';
 import { AppShell } from './layouts/AppShell';
+import { RequireAuth } from './components/RequireAuth';
 
 // Auth (rendered without the buyer shell)
 import LoginPage from './features/auth/LoginPage';
@@ -24,6 +25,8 @@ import ProfilePage from './features/account/ProfilePage';
 import EditProfilePage from './features/account/EditProfilePage';
 import SettingsPage from './features/account/SettingsPage';
 import BecomePartnerPage from './features/account/BecomePartnerPage';
+import CheckoutPage from './features/checkout/CheckoutPage';
+import OrderPlacedPage from './features/checkout/OrderPlacedPage';
 
 export const router = createBrowserRouter([
   { path: '/', element: <Navigate to="/home" replace /> },
@@ -43,6 +46,8 @@ export const router = createBrowserRouter([
       { path: '/product/:id', element: <ProductDetailsPage /> },
       { path: '/store/:id', element: <ProviderStorefrontPage /> },
       { path: '/cart', element: <CartPage /> },
+      { path: '/checkout', element: <RequireAuth><CheckoutPage /></RequireAuth> },
+      { path: '/order-placed', element: <RequireAuth><OrderPlacedPage /></RequireAuth> },
       { path: '/orders', element: <OrdersPage /> },
       { path: '/orders/:id', element: <OrderDetailPage /> },
       { path: '/orders/:id/receipt', element: <UploadReceiptPage /> },

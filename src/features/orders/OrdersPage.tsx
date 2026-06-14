@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Page } from '../../layouts/Page';
 import { Tabs } from '../../components/Tabs';
 import { OrderCard } from '../../components/OrderCard';
-import { orders } from '../../data/orders';
+import { useOrders } from '../../context/OrdersContext';
 import type { OrderStatus } from '../../data/types';
 import './orders.css';
 
@@ -12,6 +12,7 @@ const STATUSES: OrderStatus[] = ['awaiting-payment', 'verified', 'confirmed', 'c
 
 export default function OrdersPage() {
   const { t } = useTranslation();
+  const { orders } = useOrders();
   const [filter, setFilter] = useState<Filter>('all');
 
   const tabs = [
@@ -21,7 +22,7 @@ export default function OrdersPage() {
 
   const filtered = useMemo(
     () => (filter === 'all' ? orders : orders.filter((o) => o.status === filter)),
-    [filter],
+    [filter, orders],
   );
 
   return (

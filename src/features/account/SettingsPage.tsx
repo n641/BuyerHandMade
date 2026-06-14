@@ -6,11 +6,13 @@ import { Card } from '../../components/Card';
 import { Switch } from '../../components/Switch';
 import { Icon } from '../../components/Icon';
 import { LanguageToggle } from '../../components/LanguageToggle';
+import { useAuth } from '../../context/AuthContext';
 import './account.css';
 
 export default function SettingsPage() {
   const { t } = useTranslation();
   const navigate = useNavigate();
+  const { isAuthenticated, logout } = useAuth();
   const [push, setPush] = useState(true);
   const [emailUpdates, setEmailUpdates] = useState(true);
   const [orderUpdates, setOrderUpdates] = useState(true);
@@ -47,19 +49,36 @@ export default function SettingsPage() {
 
       <Card className="settings-group">
         <h2>{t('settings.account')}</h2>
-        <Link to="/forgot-password" className="settings-link">
-          <Icon name="lock" size={18} />
-          <span>{t('settings.changePassword')}</span>
-          <Icon name="chevron-right" size={18} className="settings-link__chev" />
-        </Link>
-        <button type="button" className="settings-link" onClick={() => navigate('/login')}>
-          <Icon name="logout" size={18} />
-          <span>{t('settings.logout')}</span>
-        </button>
-        <button type="button" className="settings-link settings-link--danger">
-          <Icon name="trash" size={18} />
-          <span>{t('settings.deleteAccount')}</span>
-        </button>
+        {isAuthenticated ? (
+          <>
+            <Link to="/forgot-password" className="settings-link">
+              <Icon name="lock" size={18} />
+              <span>{t('settings.changePassword')}</span>
+              <Icon name="chevron-right" size={18} className="settings-link__chev" />
+            </Link>
+            <button
+              type="button"
+              className="settings-link"
+              onClick={() => {
+                logout();
+                navigate('/home');
+              }}
+            >
+              <Icon name="logout" size={18} />
+              <span>{t('settings.logout')}</span>
+            </button>
+            <button type="button" className="settings-link settings-link--danger">
+              <Icon name="trash" size={18} />
+              <span>{t('settings.deleteAccount')}</span>
+            </button>
+          </>
+        ) : (
+          <Link to="/login" className="settings-link">
+            <Icon name="logout" size={18} />
+            <span>{t('profile.login')}</span>
+            <Icon name="chevron-right" size={18} className="settings-link__chev" />
+          </Link>
+        )}
       </Card>
     </Page>
   );

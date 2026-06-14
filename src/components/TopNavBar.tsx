@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { cx } from '../lib/cx';
 import { useCart } from '../context/CartContext';
 import { useFavourites } from '../context/FavouritesContext';
+import { useAuth } from '../context/AuthContext';
 import { categories } from '../data/catalog';
 import { currentUser } from '../data/user';
 import { useLang } from '../lib/localize';
@@ -20,6 +21,7 @@ export function TopNavBar() {
   const navigate = useNavigate();
   const cart = useCart();
   const favourites = useFavourites();
+  const { isAuthenticated } = useAuth();
   const [query, setQuery] = useState('');
   const [drawerOpen, setDrawerOpen] = useState(false);
 
@@ -79,9 +81,15 @@ export function TopNavBar() {
             <Icon name="cart" size={22} />
             {cart.count > 0 && <span className="topnav__badge">{cart.count}</span>}
           </Link>
-          <Link to="/profile" className="topnav__avatar" aria-label={t('nav.profile')}>
-            <Avatar src={currentUser.avatar} name={tl(currentUser.name)} size={36} />
-          </Link>
+          {isAuthenticated ? (
+            <Link to="/profile" className="topnav__avatar" aria-label={t('nav.profile')}>
+              <Avatar src={currentUser.avatar} name={tl(currentUser.name)} size={36} />
+            </Link>
+          ) : (
+            <Link to="/login" className="topnav__icon" aria-label={t('profile.login')}>
+              <Icon name="user" size={22} />
+            </Link>
+          )}
           <LanguageToggle className="topnav__lang" />
         </div>
       </div>

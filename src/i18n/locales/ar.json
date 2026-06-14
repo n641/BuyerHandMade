@@ -141,7 +141,11 @@
     "heroCta": "تسوّق الآن",
     "categoriesTitle": "تسوّق حسب الفئة",
     "dealsTitle": "عروض ساخنة",
-    "featuredTitle": "مختارات مميزة"
+    "featuredTitle": "مختارات مميزة",
+    "partnersTitle": "شركاؤنا من الحرفيين",
+    "ctaTitle": "حوّل شغفك إلى عمل.",
+    "ctaText": "انضم إلى آلاف الصُنّاع الذين يشاركون حرفتهم مع العالم. نحن نوفّر الأدوات، وأنت تقدّم الموهبة.",
+    "ctaButton": "انضم كصانع"
   },
   "search": {
     "resultsTitle": "نتائج البحث عن \"{{query}}\"",
@@ -201,7 +205,34 @@
     "summary": "الملخص",
     "shippingTo": "الشحن إلى",
     "uploadReceipt": "رفع إيصال الدفع",
-    "rateOrder": "قيّم هذا الطلب"
+    "rateOrder": "قيّم هذا الطلب",
+    "paymentDelivery": "الدفع والتوصيل"
+  },
+  "checkout": {
+    "title": "إتمام الطلب",
+    "summaryTitle": "ملخص الطلب",
+    "payment": "طريقة الدفع",
+    "transfer": "تحويل بنكي",
+    "transferHint": "ادفع بالتحويل البنكي؛ ارفع الإيصال بعد تأكيد البائع.",
+    "cod": "الدفع عند الاستلام",
+    "codHint": "ادفع نقدًا عند وصول طلبك.",
+    "delivery": "التوصيل",
+    "address": "التوصيل إلى عنوان",
+    "meetup": "لقاء واستلام",
+    "addressLabel": "عنوان التوصيل",
+    "addressPlaceholder": "الشارع، المبنى، المنطقة، المدينة",
+    "meetupLabel": "تفاصيل اللقاء",
+    "meetupPlaceholder": "صِف مكان وزمان اللقاء",
+    "contact": "هاتف التواصل",
+    "place": "تأكيد الطلب",
+    "loginRequired": "سجّل الدخول لإتمام الشراء"
+  },
+  "orderPlaced": {
+    "title": "تم تأكيد الطلب!",
+    "subtitle": "تم تسجيل طلبك {{id}} وهو قيد المعالجة.",
+    "transferNote": "سنطلب إيصال التحويل بعد أن يؤكّد البائع طلبك.",
+    "codNote": "ستدفع نقدًا عند وصول طلبك.",
+    "viewOrder": "عرض الطلب"
   },
   "receipt": {
     "title": "رفع الإيصال",
@@ -236,7 +267,11 @@
     "address": "عنوان الشحن",
     "logout": "تسجيل الخروج",
     "ordersCount": "الطلبات",
-    "favouritesCount": "المفضلة"
+    "favouritesCount": "المفضلة",
+    "guestTitle": "أنت تتصفّح كزائر",
+    "guestMessage": "سجّل الدخول أو أنشئ حسابًا لإتمام الشراء وتتبّع الطلبات وحفظ المفضلة.",
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب"
   },
   "editProfile": {
     "title": "تعديل الملف",

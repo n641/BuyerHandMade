@@ -61,6 +61,9 @@ export type OrderStatus =
   | 'confirmed'
   | 'rejected';
 
+export type PaymentMethod = 'transfer' | 'cod';
+export type DeliveryType = 'address' | 'meetup';
+
 export interface OrderItem {
   productId: string;
   name: Localized;
@@ -78,6 +81,12 @@ export interface Order {
   subtotal: number;
   shipping: number;
   total: number;
+  /* Set when the order is placed through checkout (UI-only). */
+  paymentMethod?: PaymentMethod;
+  deliveryType?: DeliveryType;
+  deliveryAddress?: string;
+  deliveryNotes?: string;
+  deliveryContact?: string;
 }
 
 export interface Address {

@@ -141,7 +141,11 @@
     "heroCta": "Shop now",
     "categoriesTitle": "Shop by category",
     "dealsTitle": "Hot deals",
-    "featuredTitle": "Featured finds"
+    "featuredTitle": "Featured finds",
+    "partnersTitle": "Our Artisan Partners",
+    "ctaTitle": "Turn your passion into a business.",
+    "ctaText": "Join thousands of makers sharing their craft with the world. We provide the tools, you provide the talent.",
+    "ctaButton": "Join as Maker"
   },
   "search": {
     "resultsTitle": "Results for \"{{query}}\"",
@@ -201,7 +205,34 @@
     "summary": "Summary",
     "shippingTo": "Shipping to",
     "uploadReceipt": "Upload payment receipt",
-    "rateOrder": "Rate this order"
+    "rateOrder": "Rate this order",
+    "paymentDelivery": "Payment & delivery"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "summaryTitle": "Order summary",
+    "payment": "Payment method",
+    "transfer": "Bank transfer",
+    "transferHint": "Pay by bank transfer; upload your receipt after the provider confirms.",
+    "cod": "Cash on delivery",
+    "codHint": "Pay with cash when your order arrives.",
+    "delivery": "Delivery",
+    "address": "Deliver to address",
+    "meetup": "Meet up",
+    "addressLabel": "Delivery address",
+    "addressPlaceholder": "Street, building, area, city",
+    "meetupLabel": "Meetup details",
+    "meetupPlaceholder": "Describe where and when to meet",
+    "contact": "Contact phone",
+    "place": "Place order",
+    "loginRequired": "Log in to checkout"
+  },
+  "orderPlaced": {
+    "title": "Order placed!",
+    "subtitle": "Your order {{id}} has been placed and is pending.",
+    "transferNote": "We'll ask for your transfer receipt once the provider confirms your order.",
+    "codNote": "You'll pay in cash when your order arrives.",
+    "viewOrder": "View order"
   },
   "receipt": {
     "title": "Upload Receipt",
@@ -236,7 +267,11 @@
     "address": "Shipping address",
     "logout": "Log out",
     "ordersCount": "Orders",
-    "favouritesCount": "Favourites"
+    "favouritesCount": "Favourites",
+    "guestTitle": "You're browsing as a guest",
+    "guestMessage": "Log in or create an account to check out, track orders, and save favourites.",
+    "login": "Log in",
+    "signup": "Create account"
   },
   "editProfile": {
     "title": "Edit Profile",
