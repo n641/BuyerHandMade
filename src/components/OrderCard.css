@@ -1,0 +1,73 @@
+.ocard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+  background: var(--hm-surface);
+  border: 1px solid var(--hm-border-soft);
+  border-radius: var(--hm-radius-lg);
+  box-shadow: var(--hm-shadow-sm);
+  color: inherit;
+  transition: box-shadow 0.2s ease, transform 0.15s ease;
+}
+.ocard:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: var(--hm-shadow-md);
+}
+
+.ocard__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.ocard__ids {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ocard__id {
+  font-weight: 800;
+  color: var(--hm-ink);
+  font-variant-numeric: tabular-nums;
+}
+.ocard__date {
+  font-size: 13px;
+  color: var(--hm-muted);
+}
+
+.ocard__thumbs {
+  display: flex;
+  gap: 8px;
+}
+.ocard__thumbs img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: var(--hm-radius-sm);
+  background: var(--hm-bg-2);
+}
+
+.ocard__foot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-block-start: 12px;
+  border-block-start: 1px solid var(--hm-border-soft);
+}
+.ocard__meta {
+  font-size: 13px;
+  color: var(--hm-muted);
+}
+.ocard__total {
+  margin-inline-start: auto;
+  font-weight: 800;
+  color: var(--hm-ink);
+}
+.ocard__chev {
+  color: var(--hm-muted);
+}
+[dir='rtl'] .ocard__chev {
+  transform: scaleX(-1);
+}

@@ -1,0 +1,27 @@
+.page {
+  max-width: 1240px;
+  margin-inline: auto;
+  padding: clamp(20px, 4vw, 32px) clamp(16px, 4vw, 32px);
+}
+.page--narrow {
+  max-width: 760px;
+}
+
+/* Shared product grid: multi-column on desktop, 2-up on phones. */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: clamp(12px, 2vw, 20px);
+}
+
+/* Generic page title block */
+.page-title {
+  margin-block-end: 20px;
+}
+.page-title h1 {
+  font-size: clamp(26px, 3.4vw, 36px);
+}
+.page-title p {
+  margin-block-start: 6px;
+  color: var(--hm-muted);
+}

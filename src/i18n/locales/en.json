@@ -1,0 +1,279 @@
+{
+  "common": {
+    "brand": "HandMade",
+    "tagline": "Built by Hands, For Hearts",
+    "languageName": "العربية",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter your full name",
+    "email": "Email Address",
+    "emailPlaceholder": "hello@handmade.com",
+    "phone": "Phone Number",
+    "phonePlaceholder": "+20 1XX XXX XXXX",
+    "password": "Password",
+    "passwordPlaceholder": "Your secret passphrase",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "back": "Back",
+    "backToLogin": "Back to login",
+    "copyright": "© {{year}} HandMade. Crafted with love in Egypt."
+  },
+  "login": {
+    "title": "Welcome Back!",
+    "subtitle": "Keep the magic alive — pick up right where you left off.",
+    "visualTitle": "Every piece tells a story.",
+    "visualSubtitle": "Support independent makers and find unique treasures crafted with passion.",
+    "forgot": "Forgot password?",
+    "submit": "Log in",
+    "noAccount": "Don't have an account?",
+    "signupLink": "Sign up"
+  },
+  "signup": {
+    "title": "Create your account",
+    "subtitle": "Join our community of makers and collectors today.",
+    "visualTitle": "Start your artisanal journey with us.",
+    "visualSubtitle": "Create your space to share and shop unique crafts.",
+    "confirmPassword": "Confirm Password",
+    "terms": "By signing up, you agree to our <terms>Terms of Service</terms> and <privacy>Privacy Policy</privacy>.",
+    "submit": "Create account",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Log in"
+  },
+  "verify": {
+    "title": "Check your inbox",
+    "subtitle": "We've sent a 6-digit verification code to <strong>{{email}}</strong>.",
+    "visualTitle": "Almost there!",
+    "visualSubtitle": "An email verification will be sent to your inbox.",
+    "codeLabel": "Verification code",
+    "submit": "Verify Account",
+    "noCode": "Didn't receive the code?",
+    "resendIn": "Resend code in {{time}}",
+    "resend": "Resend code",
+    "backToLogin": "Back to login"
+  },
+  "forgot": {
+    "title": "Forgot Password?",
+    "subtitle": "Don't worry, it happens to the best of us. Enter your email address and we'll send you a link to reset your password.",
+    "visualTitle": "Keep the magic alive",
+    "visualSubtitle": "Pick up right where you left off in your creative journey.",
+    "submit": "Send reset link",
+    "backToLogin": "Back to login"
+  },
+  "reset": {
+    "title": "Reset Password",
+    "subtitle": "Almost there! Create a new password and secure your creative space.",
+    "visualTitle": "Secure your space",
+    "visualSubtitle": "Create a new password to protect your creative world.",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "submit": "Save new password",
+    "backToLogin": "Back to login"
+  },
+  "validation": {
+    "required": "This field is required.",
+    "email": "Please enter a valid email address.",
+    "minPassword": "Password must be at least 8 characters.",
+    "passwordMatch": "Passwords do not match.",
+    "fullName": "Please enter your full name.",
+    "otpIncomplete": "Please enter all 6 digits.",
+    "terms": "Please accept the Terms to continue."
+  },
+  "feedback": {
+    "loginSuccess": "Signed in successfully!",
+    "resetSuccess": "Your password has been updated. You can now log in.",
+    "codeResent": "A new code is on its way."
+  },
+  "nav": {
+    "home": "Home",
+    "orders": "My Orders",
+    "favourites": "Favourites",
+    "cart": "Cart",
+    "profile": "Profile",
+    "settings": "Settings",
+    "partner": "Become a Partner",
+    "categories": "Categories",
+    "search": "Search",
+    "searchPlaceholder": "Search crafts...",
+    "menu": "Open menu",
+    "close": "Close",
+    "primary": "Primary"
+  },
+  "footer": {
+    "blurb": "A marketplace for handmade treasures, connecting independent makers with people who love their craft.",
+    "account": "Account",
+    "company": "Company",
+    "about": "About us",
+    "help": "Help Center"
+  },
+  "categories": {
+    "ceramics": "Ceramics",
+    "jewelry": "Jewelry",
+    "home-living": "Home & Living",
+    "textiles": "Textiles",
+    "leather": "Leather",
+    "woodwork": "Woodwork",
+    "candles": "Candles"
+  },
+  "orderStatus": {
+    "verified": "Verified",
+    "awaiting-payment": "Awaiting Payment",
+    "completed": "Completed",
+    "confirmed": "Confirmed",
+    "rejected": "Rejected"
+  },
+  "shop": {
+    "seeAll": "See all",
+    "sale": "Sale",
+    "soldOut": "Sold out",
+    "addToCart": "Add to cart",
+    "addFavourite": "Add to favourites",
+    "removeFavourite": "Remove from favourites",
+    "quantity": "Quantity",
+    "increase": "Increase quantity",
+    "decrease": "Decrease quantity",
+    "reviews": "Reviews",
+    "inStock": "In stock",
+    "outOfStock": "Currently unavailable",
+    "continueShopping": "Continue shopping"
+  },
+  "home": {
+    "heroTitle": "Curated Craftsmanship, Delivered Home.",
+    "heroSubtitle": "Discover one-of-a-kind handmade pieces from independent makers across Egypt.",
+    "heroCta": "Shop now",
+    "categoriesTitle": "Shop by category",
+    "dealsTitle": "Hot deals",
+    "featuredTitle": "Featured finds"
+  },
+  "search": {
+    "resultsTitle": "Results for \"{{query}}\"",
+    "allResults": "All products",
+    "count": "{{count}} items",
+    "emptyTitle": "No results found",
+    "emptyMessage": "We couldn't find anything matching your search. Try different keywords or browse our categories.",
+    "browse": "Browse all products",
+    "sortBy": "Sort by",
+    "sortPopular": "Most popular",
+    "sortPriceLow": "Price: low to high",
+    "sortPriceHigh": "Price: high to low",
+    "sortRating": "Top rated"
+  },
+  "category": {
+    "count": "{{count}} products"
+  },
+  "product": {
+    "description": "Description",
+    "reviews": "Reviews",
+    "aboutMaker": "About the maker",
+    "visitStore": "Visit store",
+    "relatedTitle": "You may also like",
+    "shipping": "Ships in 3–5 days",
+    "secure": "Secure checkout",
+    "reviewsTitle": "Customer reviews"
+  },
+  "storefront": {
+    "products": "Products",
+    "about": "About",
+    "reviews": "Reviews",
+    "joined": "Member since {{year}}",
+    "follow": "Follow",
+    "productCount": "{{count}} products"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "summary": "Order summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "total": "Total",
+    "checkout": "Proceed to checkout",
+    "remove": "Remove",
+    "emptyTitle": "Your cart is empty",
+    "emptyMessage": "Looks like you haven't added anything yet. Explore our makers and find something you love."
+  },
+  "orders": {
+    "title": "My Orders",
+    "subtitle": "Track and manage your purchases.",
+    "itemsCount": "{{count}} items",
+    "empty": "You have no orders yet.",
+    "filterAll": "All"
+  },
+  "orderDetail": {
+    "placedOn": "Placed on {{date}}",
+    "items": "Items",
+    "summary": "Summary",
+    "shippingTo": "Shipping to",
+    "uploadReceipt": "Upload payment receipt",
+    "rateOrder": "Rate this order"
+  },
+  "receipt": {
+    "title": "Upload Receipt",
+    "subtitle": "Upload a photo of your payment receipt for order {{id}} so we can verify it.",
+    "dropzone": "Tap to upload or drag a photo here",
+    "formats": "PNG or JPG up to 5MB",
+    "submit": "Submit receipt",
+    "success": "Receipt uploaded! We'll verify your payment shortly.",
+    "change": "Choose a different photo"
+  },
+  "rate": {
+    "title": "Rate your order",
+    "subtitle": "Tell other shoppers about your experience with {{provider}}.",
+    "yourRating": "Your rating",
+    "reviewLabel": "Your review",
+    "reviewPlaceholder": "What did you love? What could be better?",
+    "submit": "Submit review",
+    "success": "Thanks for your feedback!"
+  },
+  "favourites": {
+    "title": "My Favourites",
+    "subtitle": "{{count}} saved items",
+    "emptyTitle": "No favourites yet",
+    "emptyMessage": "Tap the heart on any product to save it here for later.",
+    "browse": "Discover products"
+  },
+  "profile": {
+    "title": "My Profile",
+    "editProfile": "Edit profile",
+    "memberSince": "Member since {{year}}",
+    "contact": "Contact details",
+    "address": "Shipping address",
+    "logout": "Log out",
+    "ordersCount": "Orders",
+    "favouritesCount": "Favourites"
+  },
+  "editProfile": {
+    "title": "Edit Profile",
+    "address": "Street address",
+    "city": "City",
+    "changePhoto": "Change photo",
+    "save": "Save changes",
+    "cancel": "Cancel",
+    "success": "Your profile has been updated."
+  },
+  "settings": {
+    "title": "Settings",
+    "preferences": "Preferences",
+    "notifications": "Notifications",
+    "account": "Account",
+    "language": "Language",
+    "pushNotifs": "Push notifications",
+    "emailNotifs": "Email updates",
+    "orderUpdates": "Order updates",
+    "changePassword": "Change password",
+    "logout": "Log out",
+    "deleteAccount": "Delete account"
+  },
+  "partner": {
+    "title": "Become a Partner",
+    "subtitle": "Open your own shop on HandMade and reach thousands of craft lovers.",
+    "benefit1Title": "Reach more buyers",
+    "benefit1": "List your creations to a growing community of collectors.",
+    "benefit2Title": "Simple selling",
+    "benefit2": "Manage orders, payments, and shipping in one place.",
+    "benefit3Title": "Grow your craft",
+    "benefit3": "Get insights and support to turn your passion into a business.",
+    "formTitle": "Tell us about your craft",
+    "shopName": "Shop name",
+    "craftType": "What do you make?",
+    "about": "About your shop",
+    "submit": "Apply now",
+    "success": "Application received! We'll be in touch soon."
+  }
+}

@@ -1,0 +1,25 @@
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--hm-muted);
+}
+.crumbs a {
+  color: var(--hm-muted);
+  font-weight: 600;
+}
+.crumbs a:hover {
+  color: var(--hm-coral);
+}
+.crumbs span[aria-current='page'] {
+  color: var(--hm-ink-2);
+  font-weight: 700;
+}
+.crumbs__sep {
+  color: var(--hm-border);
+}
+[dir='rtl'] .crumbs__sep {
+  transform: scaleX(-1);
+}

@@ -1,0 +1,138 @@
+/* ============================================================
+   HandMade — design tokens & base styles
+   Palette / type scale extracted from Figma "Auth" (node 2:815).
+   Light theme only (the auth design is light). Uses CSS logical
+   properties throughout so layouts mirror correctly under RTL.
+   ============================================================ */
+:root {
+  /* Brand */
+  --hm-coral: #ff6b5e;
+  --hm-coral-strong: #ae3029;
+  --hm-coral-tint: #fff0ee;
+  --hm-teal: #006b5e;
+  --hm-teal-soft: #79f7e1;
+
+  /* Ink / text */
+  --hm-ink: #251817;
+  --hm-ink-2: #59413e;
+  --hm-muted: #8c716d;
+
+  /* Surfaces */
+  --hm-bg: #fff8f7;
+  --hm-bg-2: #fff0ee;
+  --hm-surface: #ffffff;
+  --hm-border: #e0bfbb;
+  --hm-border-soft: #f3e6e3;
+
+  /* Feedback */
+  --hm-error: #ae3029;
+  --hm-error-bg: rgba(174, 48, 41, 0.08);
+  --hm-success: #006b5e;
+
+  /* Typography */
+  --hm-sans: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --hm-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+
+  /* Radii */
+  --hm-radius-sm: 10px;
+  --hm-radius: 14px;
+  --hm-radius-lg: 24px;
+  --hm-radius-pill: 999px;
+
+  /* Elevation */
+  --hm-shadow-sm: 0 1px 2px rgba(37, 24, 23, 0.06), 0 1px 3px rgba(37, 24, 23, 0.05);
+  --hm-shadow-md: 0 18px 48px -24px rgba(89, 65, 62, 0.45);
+  --hm-shadow-coral: 0 14px 26px -10px rgba(255, 107, 94, 0.55);
+
+  /* Focus ring */
+  --hm-focus: 0 0 0 3px rgba(255, 107, 94, 0.35);
+
+  color-scheme: light;
+  font-family: var(--hm-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--hm-ink-2);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--hm-bg);
+  color: var(--hm-ink-2);
+}
+
+#root {
+  min-height: 100svh;
+  isolation: isolate;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--hm-display);
+  color: var(--hm-ink);
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--hm-coral);
+  font-weight: 600;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Visible, consistent keyboard focus everywhere */
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: none;
+  box-shadow: var(--hm-focus);
+  border-radius: var(--hm-radius-sm);
+}
+
+/* Screen-reader-only utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

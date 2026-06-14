@@ -1,0 +1,33 @@
+.qty {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid var(--hm-border);
+  border-radius: var(--hm-radius);
+  overflow: hidden;
+}
+.qty button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 44px;
+  border: none;
+  background: var(--hm-surface);
+  color: var(--hm-ink-2);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+.qty button:hover:not(:disabled) {
+  background: var(--hm-bg-2);
+}
+.qty button:disabled {
+  color: var(--hm-border);
+  cursor: not-allowed;
+}
+.qty__value {
+  min-width: 40px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--hm-ink);
+  font-variant-numeric: tabular-nums;
+}

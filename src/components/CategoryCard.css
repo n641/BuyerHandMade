@@ -1,0 +1,37 @@
+.ccard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 14px;
+  text-align: center;
+  background: var(--hm-surface);
+  border: 1px solid var(--hm-border-soft);
+  border-radius: var(--hm-radius-lg);
+  color: var(--hm-ink-2);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.ccard:hover {
+  text-decoration: none;
+  transform: translateY(-3px);
+  border-color: var(--hm-coral);
+  box-shadow: var(--hm-shadow-md);
+}
+.ccard__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--hm-coral-tint);
+  color: var(--hm-coral);
+}
+.ccard__name {
+  font-weight: 700;
+  color: var(--hm-ink);
+}
+.ccard__count {
+  font-size: 13px;
+  color: var(--hm-muted);
+}

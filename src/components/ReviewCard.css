@@ -1,0 +1,34 @@
+.rcard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  background: var(--hm-surface);
+  border: 1px solid var(--hm-border-soft);
+  border-radius: var(--hm-radius-lg);
+}
+.rcard__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.rcard__who {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.rcard__author {
+  font-weight: 700;
+  color: var(--hm-ink);
+}
+.rcard__date {
+  font-size: 13px;
+  color: var(--hm-muted);
+}
+.rcard__stars {
+  margin-inline-start: auto;
+}
+.rcard__text {
+  color: var(--hm-ink-2);
+  line-height: 1.6;
+}

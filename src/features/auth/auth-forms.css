@@ -1,0 +1,119 @@
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.auth-form__header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.auth-form__title {
+  font-size: clamp(26px, 3vw, 32px);
+}
+.auth-form__subtitle {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--hm-muted);
+}
+.auth-form__subtitle strong {
+  color: var(--hm-ink-2);
+  font-weight: 700;
+}
+
+.auth-form__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Two fields side by side on wider cards (e.g. signup passwords). */
+.auth-form__grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+@media (max-width: 540px) {
+  .auth-form__grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.auth-form__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.auth-form__row--end {
+  justify-content: flex-end;
+}
+
+.auth-form__alt {
+  text-align: center;
+  font-size: 15px;
+  color: var(--hm-muted);
+}
+.auth-form__alt a {
+  margin-inline-start: 6px;
+}
+
+/* Terms checkbox row */
+.auth-terms {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--hm-muted);
+}
+.auth-terms input {
+  flex: none;
+  inline-size: 20px;
+  block-size: 20px;
+  margin-block-start: 1px;
+  accent-color: var(--hm-coral);
+}
+.auth-terms a {
+  font-weight: 700;
+}
+
+/* Resend row on the verification screen */
+.auth-resend {
+  text-align: center;
+  font-size: 15px;
+  color: var(--hm-muted);
+}
+.auth-resend button {
+  margin-inline-start: 6px;
+  padding: 0;
+  font: inherit;
+  font-weight: 700;
+  color: var(--hm-coral);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.auth-resend button:disabled {
+  color: var(--hm-muted);
+  cursor: default;
+}
+
+/* Inline status banner */
+.auth-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--hm-radius);
+}
+.auth-banner--success {
+  color: var(--hm-success);
+  background: rgba(0, 107, 94, 0.1);
+}
+.auth-banner--error {
+  color: var(--hm-error);
+  background: var(--hm-error-bg);
+}

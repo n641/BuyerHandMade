@@ -1,0 +1,279 @@
+{
+  "common": {
+    "brand": "هاند ميد",
+    "tagline": "صُنع بالأيادي، من أجل القلوب",
+    "languageName": "English",
+    "fullName": "الاسم الكامل",
+    "fullNamePlaceholder": "أدخل اسمك الكامل",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "hello@handmade.com",
+    "phone": "رقم الهاتف",
+    "phonePlaceholder": "+20 1XX XXX XXXX",
+    "password": "كلمة المرور",
+    "passwordPlaceholder": "كلمة المرور السرية",
+    "showPassword": "إظهار كلمة المرور",
+    "hidePassword": "إخفاء كلمة المرور",
+    "back": "رجوع",
+    "backToLogin": "العودة لتسجيل الدخول",
+    "copyright": "© {{year}} هاند ميد. صُنع بحب في مصر."
+  },
+  "login": {
+    "title": "أهلاً بعودتك!",
+    "subtitle": "لنُكمل الإبداع — تابِع من حيث توقّفت.",
+    "visualTitle": "كل قطعة تحكي قصة.",
+    "visualSubtitle": "ادعم الصُنّاع المستقلين واكتشف كنوزاً فريدة صُنعت بشغف.",
+    "forgot": "نسيت كلمة المرور؟",
+    "submit": "تسجيل الدخول",
+    "noAccount": "ليس لديك حساب؟",
+    "signupLink": "إنشاء حساب"
+  },
+  "signup": {
+    "title": "أنشئ حسابك",
+    "subtitle": "انضم إلى مجتمع الصُنّاع والمقتنين اليوم.",
+    "visualTitle": "ابدأ رحلتك الحرفية معنا.",
+    "visualSubtitle": "أنشئ مساحتك لمشاركة وتسوّق منتجات فريدة.",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "terms": "بإنشائك حساباً، فإنك توافق على <terms>شروط الخدمة</terms> و<privacy>سياسة الخصوصية</privacy>.",
+    "submit": "إنشاء حساب",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "loginLink": "تسجيل الدخول"
+  },
+  "verify": {
+    "title": "تفقّد بريدك",
+    "subtitle": "أرسلنا رمز تحقّق مكوّناً من 6 أرقام إلى <strong>{{email}}</strong>.",
+    "visualTitle": "اقتربت من الانتهاء!",
+    "visualSubtitle": "سيُرسَل بريد التحقّق إلى صندوق الوارد.",
+    "codeLabel": "رمز التحقّق",
+    "submit": "تأكيد الحساب",
+    "noCode": "لم تستلم الرمز؟",
+    "resendIn": "إعادة الإرسال خلال {{time}}",
+    "resend": "إعادة إرسال الرمز",
+    "backToLogin": "العودة لتسجيل الدخول"
+  },
+  "forgot": {
+    "title": "نسيت كلمة المرور؟",
+    "subtitle": "لا تقلق، يحدث هذا للجميع. أدخل بريدك الإلكتروني وسنرسل لك رابطاً لإعادة تعيين كلمة المرور.",
+    "visualTitle": "لنُبقِ السحر مستمراً",
+    "visualSubtitle": "تابِع من حيث توقّفت في رحلتك الإبداعية.",
+    "submit": "إرسال رابط إعادة التعيين",
+    "backToLogin": "العودة لتسجيل الدخول"
+  },
+  "reset": {
+    "title": "إعادة تعيين كلمة المرور",
+    "subtitle": "اقتربت من الانتهاء! أنشئ كلمة مرور جديدة وأمّن مساحتك الإبداعية.",
+    "visualTitle": "أمّن مساحتك",
+    "visualSubtitle": "أنشئ كلمة مرور جديدة لحماية عالمك الإبداعي.",
+    "newPassword": "كلمة المرور الجديدة",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "submit": "حفظ كلمة المرور الجديدة",
+    "backToLogin": "العودة لتسجيل الدخول"
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب.",
+    "email": "يرجى إدخال بريد إلكتروني صالح.",
+    "minPassword": "يجب ألا تقل كلمة المرور عن 8 أحرف.",
+    "passwordMatch": "كلمتا المرور غير متطابقتين.",
+    "fullName": "يرجى إدخال اسمك الكامل.",
+    "otpIncomplete": "يرجى إدخال الأرقام الستة كاملةً.",
+    "terms": "يرجى الموافقة على الشروط للمتابعة."
+  },
+  "feedback": {
+    "loginSuccess": "تم تسجيل الدخول بنجاح!",
+    "resetSuccess": "تم تحديث كلمة المرور. يمكنك الآن تسجيل الدخول.",
+    "codeResent": "رمز جديد في طريقه إليك."
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "orders": "طلباتي",
+    "favourites": "المفضلة",
+    "cart": "السلة",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات",
+    "partner": "كن شريكًا",
+    "categories": "الفئات",
+    "search": "بحث",
+    "searchPlaceholder": "ابحث عن منتجات يدوية...",
+    "menu": "فتح القائمة",
+    "close": "إغلاق",
+    "primary": "رئيسية"
+  },
+  "footer": {
+    "blurb": "سوق للكنوز المصنوعة يدويًا، يربط الصُنّاع المستقلين بمن يحبّون حرفتهم.",
+    "account": "الحساب",
+    "company": "الشركة",
+    "about": "من نحن",
+    "help": "مركز المساعدة"
+  },
+  "categories": {
+    "ceramics": "خزف",
+    "jewelry": "مجوهرات",
+    "home-living": "المنزل والمعيشة",
+    "textiles": "منسوجات",
+    "leather": "جلود",
+    "woodwork": "أعمال خشبية",
+    "candles": "شموع"
+  },
+  "orderStatus": {
+    "verified": "مُتحقَّق منه",
+    "awaiting-payment": "بانتظار الدفع",
+    "completed": "مكتمل",
+    "confirmed": "مؤكَّد",
+    "rejected": "مرفوض"
+  },
+  "shop": {
+    "seeAll": "عرض الكل",
+    "sale": "تخفيض",
+    "soldOut": "نفد",
+    "addToCart": "أضف إلى السلة",
+    "addFavourite": "أضف إلى المفضلة",
+    "removeFavourite": "إزالة من المفضلة",
+    "quantity": "الكمية",
+    "increase": "زيادة الكمية",
+    "decrease": "إنقاص الكمية",
+    "reviews": "التقييمات",
+    "inStock": "متوفر",
+    "outOfStock": "غير متوفر حاليًا",
+    "continueShopping": "متابعة التسوق"
+  },
+  "home": {
+    "heroTitle": "حِرفية منتقاة، تصل إلى منزلك.",
+    "heroSubtitle": "اكتشف قطعًا فريدة مصنوعة يدويًا من صُنّاع مستقلين في أنحاء مصر.",
+    "heroCta": "تسوّق الآن",
+    "categoriesTitle": "تسوّق حسب الفئة",
+    "dealsTitle": "عروض ساخنة",
+    "featuredTitle": "مختارات مميزة"
+  },
+  "search": {
+    "resultsTitle": "نتائج البحث عن \"{{query}}\"",
+    "allResults": "كل المنتجات",
+    "count": "{{count}} منتج",
+    "emptyTitle": "لا توجد نتائج",
+    "emptyMessage": "لم نعثر على ما يطابق بحثك. جرّب كلمات أخرى أو تصفّح فئاتنا.",
+    "browse": "تصفّح كل المنتجات",
+    "sortBy": "ترتيب حسب",
+    "sortPopular": "الأكثر رواجًا",
+    "sortPriceLow": "السعر: من الأقل للأعلى",
+    "sortPriceHigh": "السعر: من الأعلى للأقل",
+    "sortRating": "الأعلى تقييمًا"
+  },
+  "category": {
+    "count": "{{count}} منتج"
+  },
+  "product": {
+    "description": "الوصف",
+    "reviews": "التقييمات",
+    "aboutMaker": "عن الصانع",
+    "visitStore": "زيارة المتجر",
+    "relatedTitle": "قد يعجبك أيضًا",
+    "shipping": "يُشحن خلال 3–5 أيام",
+    "secure": "دفع آمن",
+    "reviewsTitle": "آراء العملاء"
+  },
+  "storefront": {
+    "products": "المنتجات",
+    "about": "نبذة",
+    "reviews": "التقييمات",
+    "joined": "عضو منذ {{year}}",
+    "follow": "متابعة",
+    "productCount": "{{count}} منتج"
+  },
+  "cart": {
+    "title": "سلة التسوق",
+    "summary": "ملخص الطلب",
+    "subtotal": "المجموع الفرعي",
+    "shipping": "الشحن",
+    "total": "الإجمالي",
+    "checkout": "إتمام الشراء",
+    "remove": "إزالة",
+    "emptyTitle": "سلتك فارغة",
+    "emptyMessage": "يبدو أنك لم تُضِف شيئًا بعد. استكشف صُنّاعنا واعثر على ما تحب."
+  },
+  "orders": {
+    "title": "طلباتي",
+    "subtitle": "تابع مشترياتك وأدِرها.",
+    "itemsCount": "{{count}} عنصر",
+    "empty": "ليس لديك طلبات بعد.",
+    "filterAll": "الكل"
+  },
+  "orderDetail": {
+    "placedOn": "تم الطلب في {{date}}",
+    "items": "العناصر",
+    "summary": "الملخص",
+    "shippingTo": "الشحن إلى",
+    "uploadReceipt": "رفع إيصال الدفع",
+    "rateOrder": "قيّم هذا الطلب"
+  },
+  "receipt": {
+    "title": "رفع الإيصال",
+    "subtitle": "ارفع صورة من إيصال الدفع للطلب {{id}} حتى نتمكن من التحقق منه.",
+    "dropzone": "اضغط للرفع أو اسحب صورة هنا",
+    "formats": "PNG أو JPG حتى 5 ميجابايت",
+    "submit": "إرسال الإيصال",
+    "success": "تم رفع الإيصال! سنتحقق من دفعتك قريبًا.",
+    "change": "اختر صورة أخرى"
+  },
+  "rate": {
+    "title": "قيّم طلبك",
+    "subtitle": "أخبر المتسوقين الآخرين عن تجربتك مع {{provider}}.",
+    "yourRating": "تقييمك",
+    "reviewLabel": "مراجعتك",
+    "reviewPlaceholder": "ما الذي أعجبك؟ وما الذي يمكن تحسينه؟",
+    "submit": "إرسال المراجعة",
+    "success": "شكرًا على رأيك!"
+  },
+  "favourites": {
+    "title": "مفضلتي",
+    "subtitle": "{{count}} عنصر محفوظ",
+    "emptyTitle": "لا مفضلات بعد",
+    "emptyMessage": "اضغط على القلب في أي منتج لحفظه هنا لاحقًا.",
+    "browse": "اكتشف المنتجات"
+  },
+  "profile": {
+    "title": "ملفي الشخصي",
+    "editProfile": "تعديل الملف",
+    "memberSince": "عضو منذ {{year}}",
+    "contact": "بيانات الاتصال",
+    "address": "عنوان الشحن",
+    "logout": "تسجيل الخروج",
+    "ordersCount": "الطلبات",
+    "favouritesCount": "المفضلة"
+  },
+  "editProfile": {
+    "title": "تعديل الملف",
+    "address": "عنوان الشارع",
+    "city": "المدينة",
+    "changePhoto": "تغيير الصورة",
+    "save": "حفظ التغييرات",
+    "cancel": "إلغاء",
+    "success": "تم تحديث ملفك الشخصي."
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "preferences": "التفضيلات",
+    "notifications": "الإشعارات",
+    "account": "الحساب",
+    "language": "اللغة",
+    "pushNotifs": "الإشعارات الفورية",
+    "emailNotifs": "تحديثات البريد الإلكتروني",
+    "orderUpdates": "تحديثات الطلبات",
+    "changePassword": "تغيير كلمة المرور",
+    "logout": "تسجيل الخروج",
+    "deleteAccount": "حذف الحساب"
+  },
+  "partner": {
+    "title": "كن شريكًا",
+    "subtitle": "افتح متجرك على هاند ميد وصِل إلى آلاف محبّي الحرف اليدوية.",
+    "benefit1Title": "وصول لعملاء أكثر",
+    "benefit1": "اعرض إبداعاتك لمجتمع متنامٍ من المقتنين.",
+    "benefit2Title": "بيع بسيط",
+    "benefit2": "أدِر الطلبات والمدفوعات والشحن في مكان واحد.",
+    "benefit3Title": "نمِّ حرفتك",
+    "benefit3": "احصل على رؤى ودعم لتحويل شغفك إلى عمل.",
+    "formTitle": "أخبرنا عن حرفتك",
+    "shopName": "اسم المتجر",
+    "craftType": "ماذا تصنع؟",
+    "about": "نبذة عن متجرك",
+    "submit": "قدّم الآن",
+    "success": "تم استلام طلبك! سنتواصل معك قريبًا."
+  }
+}
