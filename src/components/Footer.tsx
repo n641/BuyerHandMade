@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { categories } from "../data/catalog";
+import { Logo } from "./Logo";
 import "./Footer.css";
 
 export function Footer() {
@@ -11,11 +12,7 @@ export function Footer() {
     <footer className="footer">
       <div className="footer__inner">
         <div className="footer__brand">
-          <h2 className="footer__brand-title">
-            H<span className="footer__brand-title-part1">an</span>d
-            <span className="footer__brand-title-part">M</span>
-            <span className="footer__brand-title-part1">ade</span>
-          </h2>
+          <Logo height={40} />
           <p>{t("footer.blurb")}</p>
         </div>
 

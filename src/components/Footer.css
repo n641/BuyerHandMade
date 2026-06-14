@@ -73,6 +73,10 @@
   gap: 14px;
   max-width: 320px;
 }
+/* Keep the logo's aspect ratio (column flex would otherwise stretch it). */
+.footer__brand img {
+  align-self: flex-start;
+}
 
 .footer__brand-title {
   font-size: 24px;
